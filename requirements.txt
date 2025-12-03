@@ -1,9 +1,0 @@
-fastapi
-uvicorn
-convex
-open_clip_torch
-torch
-pillow
-colorthief
-numpy
-requests
